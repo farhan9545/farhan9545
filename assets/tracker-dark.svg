@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 326" width="840" height="326" role="img" aria-label="Farhan Azhar live engineering telemetry and active builds">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="325" rx="12" fill="#0D1117" stroke="#30363D"/>
+
+  <!-- Header -->
+  <text x="24" y="34" font-size="15" font-weight="700" fill="#F0F6FC">LIVE ENGINEERING TELEMETRY &amp; ACTIVE BUILDS</text>
+  <circle cx="634" cy="29" r="4" fill="#3FB950"/>
+  <text x="644" y="33" font-size="11" class="mono" fill="#8B949E">SYNCED 2026-12-31 15:00 UTC</text>
+  <line x1="24" y1="48" x2="816" y2="48" stroke="#30363D" stroke-width="1"/>
+
+  <!-- KPI Strip -->
+  <g transform="translate(24, 62)">
+    <rect x="0" y="0" width="186" height="54" rx="8" fill="#161B22" stroke="#30363D"/>
+    <text x="14" y="21" font-size="10.5" font-weight="600" fill="#8B949E" letter-spacing="0.6">EXPERIENCE</text>
+    <text x="14" y="43" font-size="20" font-weight="700" class="mono" fill="#F0F6FC">8+ YRS</text>
+
+    <rect x="202" y="0" width="186" height="54" rx="8" fill="#161B22" stroke="#30363D"/>
+    <text x="216" y="21" font-size="10.5" font-weight="600" fill="#8B949E" letter-spacing="0.6">OSS AI PRs TRACKED</text>
+    <text x="216" y="43" font-size="20" font-weight="700" class="mono" fill="#58A6FF">17 ACTIVE</text>
+
+    <rect x="404" y="0" width="186" height="54" rx="8" fill="#161B22" stroke="#30363D"/>
+    <text x="418" y="21" font-size="10.5" font-weight="600" fill="#8B949E" letter-spacing="0.6">SOVEREIGN PLATFORMS</text>
+    <text x="418" y="43" font-size="20" font-weight="700" class="mono" fill="#3FB950">15+ BUILT</text>
+
+    <rect x="606" y="0" width="186" height="54" rx="8" fill="#161B22" stroke="#30363D"/>
+    <text x="620" y="21" font-size="10.5" font-weight="600" fill="#8B949E" letter-spacing="0.6">EDGE SOAK TELEMETRY</text>
+    <text x="620" y="43" font-size="20" font-weight="700" class="mono" fill="#39C5CF">37.7 MB RSS</text>
+  </g>
+
+  <!-- Active Build Rows -->
+  <g transform="translate(24, 136)">
+    <text x="0" y="13" font-size="13" font-weight="600" fill="#F0F6FC">NaviGait / Navi Mini v1.3</text>
+    <text x="0" y="29" font-size="11" fill="#8B949E">Embodied Care Robot · Pydantic AI · Jetson / DGX Spark</text>
+    <rect x="448" y="8" width="200" height="8" rx="4" fill="#21262D"/>
+    <rect x="448" y="8" width="184" height="8" rx="4" fill="#3FB950"/>
+    <text x="662" y="16" font-size="10.5" font-weight="600" fill="#3FB950" letter-spacing="0.4">ACTIVE R&amp;D</text>
+  </g>
+  <g transform="translate(24, 180)">
+    <text x="0" y="13" font-size="13" font-weight="600" fill="#F0F6FC">Sovereign B2B Systems of Action</text>
+    <text x="0" y="29" font-size="11" fill="#8B949E">15+ U.S. &amp; EU Compliance Platforms · PG16 FORCE RLS · MCP</text>
+    <rect x="448" y="8" width="200" height="8" rx="4" fill="#21262D"/>
+    <rect x="448" y="8" width="176" height="8" rx="4" fill="#58A6FF"/>
+    <text x="662" y="16" font-size="10.5" font-weight="600" fill="#58A6FF" letter-spacing="0.4">PRODUCTION</text>
+  </g>
+  <g transform="translate(24, 224)">
+    <text x="0" y="13" font-size="13" font-weight="600" fill="#F0F6FC">Open-Source AI Agent Core</text>
+    <text x="0" y="29" font-size="11" fill="#8B949E">Google Gemini · LiveKit · Qdrant · Browser Use · LangExtract</text>
+    <rect x="448" y="8" width="200" height="8" rx="4" fill="#21262D"/>
+    <rect x="448" y="8" width="168" height="8" rx="4" fill="#39C5CF"/>
+    <text x="662" y="16" font-size="10.5" font-weight="600" fill="#39C5CF" letter-spacing="0.4">16 OPEN · 1 MERGED</text>
+  </g>
+  <g transform="translate(24, 268)">
+    <text x="0" y="13" font-size="13" font-weight="600" fill="#F0F6FC">Multi-Factor Quant Alpha Desk</text>
+    <text x="0" y="29" font-size="11" fill="#8B949E">5-Pillar Crypto Engine · TFT Signals · LLM Macro Gate</text>
+    <rect x="448" y="8" width="200" height="8" rx="4" fill="#21262D"/>
+    <rect x="448" y="8" width="152" height="8" rx="4" fill="#D29922"/>
+    <text x="662" y="16" font-size="10.5" font-weight="600" fill="#D29922" letter-spacing="0.4">LIVE TELEMETRY</text>
+  </g>
+</svg>
