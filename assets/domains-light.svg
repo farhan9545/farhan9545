@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 208" width="840" height="208" role="img" aria-label="Core AI Engineering Focus Areas">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="207" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="18" y="31" font-size="11" font-weight="700" class="mono" fill="#0969DA" letter-spacing="0.8">CORE FOCUS AREAS — WHAT I BUILD</text>
+  <g transform="translate(18, 48)">
+    <rect x="0" y="0" width="192" height="142" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="0" y="0" width="192" height="3.5" rx="2" fill="#1A7F37"/>
+    <rect x="14" y="16" width="128" height="19" rx="9.5" fill="#EAEEF2"/>
+    <text x="22" y="29" font-size="9.5" font-weight="700" class="mono" fill="#1A7F37" letter-spacing="0.5">EMBODIED AI</text>
+    <text x="14" y="57" font-size="13.5" font-weight="700" fill="#1F2328">Care &amp; Edge Robotics</text>
+    <line x1="14" y1="68" x2="178" y2="68" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="14" y="86" font-size="11" fill="#59636E">• NaviGait &amp; Navi Mini</text>
+    <text x="14" y="106" font-size="11" fill="#59636E">• Vision Transformers</text>
+    <text x="14" y="126" font-size="11" fill="#59636E">• NVIDIA Jetson / DGX</text>
+  </g>
+  <g transform="translate(222, 48)">
+    <rect x="0" y="0" width="192" height="142" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="0" y="0" width="192" height="3.5" rx="2" fill="#0969DA"/>
+    <rect x="14" y="16" width="128" height="19" rx="9.5" fill="#EAEEF2"/>
+    <text x="22" y="29" font-size="9.5" font-weight="700" class="mono" fill="#0969DA" letter-spacing="0.5">ENTERPRISE GENAI</text>
+    <text x="14" y="57" font-size="13.5" font-weight="700" fill="#1F2328">Air-Gapped &amp; Private AI</text>
+    <line x1="14" y1="68" x2="178" y2="68" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="14" y="86" font-size="11" fill="#59636E">• Fortune 500 MedTech</text>
+    <text x="14" y="106" font-size="11" fill="#59636E">• Text-to-SQL Agents</text>
+    <text x="14" y="126" font-size="11" fill="#59636E">• Zero Data Leakage</text>
+  </g>
+  <g transform="translate(426, 48)">
+    <rect x="0" y="0" width="192" height="142" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="0" y="0" width="192" height="3.5" rx="2" fill="#8250DF"/>
+    <rect x="14" y="16" width="128" height="19" rx="9.5" fill="#EAEEF2"/>
+    <text x="22" y="29" font-size="9.5" font-weight="700" class="mono" fill="#8250DF" letter-spacing="0.5">AGENTIC SYSTEMS</text>
+    <text x="14" y="57" font-size="13.5" font-weight="700" fill="#1F2328">Autonomous Workflows</text>
+    <line x1="14" y1="68" x2="178" y2="68" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="14" y="86" font-size="11" fill="#59636E">• LangGraph &amp; GraphRAG</text>
+    <text x="14" y="106" font-size="11" fill="#59636E">• MCP &amp; Tool Runtimes</text>
+    <text x="14" y="126" font-size="11" fill="#59636E">• Sovereign B2B SaaS</text>
+  </g>
+  <g transform="translate(630, 48)">
+    <rect x="0" y="0" width="192" height="142" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <rect x="0" y="0" width="192" height="3.5" rx="2" fill="#9A6700"/>
+    <rect x="14" y="16" width="128" height="19" rx="9.5" fill="#EAEEF2"/>
+    <text x="22" y="29" font-size="9.5" font-weight="700" class="mono" fill="#9A6700" letter-spacing="0.5">QUANT &amp; MLOPS</text>
+    <text x="14" y="57" font-size="13.5" font-weight="700" fill="#1F2328">FinTech &amp; Optimization</text>
+    <line x1="14" y1="68" x2="178" y2="68" stroke="#D0D7DE" stroke-width="1"/>
+    <text x="14" y="86" font-size="11" fill="#59636E">• Algorithmic Portfolios</text>
+    <text x="14" y="106" font-size="11" fill="#59636E">• Temporal Transformers</text>
+    <text x="14" y="126" font-size="11" fill="#59636E">• LLM Compression</text>
+  </g>
+</svg>

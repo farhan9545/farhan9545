@@ -50,6 +50,18 @@
 
 ---
 
+### Core Focus Areas
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/domains-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/domains-light.svg" />
+    <img alt="Core AI Engineering Focus Areas: Embodied AI, Enterprise GenAI, Agentic Systems, Quant and MLOps" src="./assets/domains-light.svg" width="100%" />
+  </picture>
+</div>
+
+---
+
 ### Live Engineering Telemetry &amp; Currently Building
 
 <div align="center">
@@ -62,91 +74,7 @@
 
 ---
 
-### Production System Architectures
-
-#### 1. NaviGait &amp; Navi Mini — Embodied Care-Robotics Edge Architecture
-
-Directed the end-to-end R&amp;D and agentic control plane for the **NaviGait** video-based gait analysis platform and **Navi Mini** elderly-care companion robot—running Vision Transformers, conversational ASR/TTS, and a deterministic safety envelope directly on **NVIDIA Jetson** &amp; **DGX Spark** hardware.
-
-```mermaid
-flowchart LR
-    subgraph SENSORS["Edge Perception & Multimodal I/O"]
-        CAM["RGB-D / Video Stream\n(Vision Transformers · Gait Pose)"]
-        MIC["Far-Field Audio & ASR\n(Emotion & Intent Detection)"]
-        ENV["Telemetry & Fall Sensors\n(Local Event Bus)"]
-    end
-
-    subgraph BRAIN["Navi Intelligence Platform (v1.1 - v1.3)"]
-        AGENT["Pydantic AI Agentic Brain\n(Structured Tool Routing)"]
-        MEM["Atomic SQLite StateStore\n(platform.db · WAL Mode)"]
-        ADAPT["Always-On Self-Adaptation\n(Context & Care Routines)"]
-    end
-
-    subgraph SAFETY["4 Deterministic Safety Boundaries"]
-        B1["1. Hardware Preemption\n& Kinematics Clamp"]
-        B2["2. Zero-Cloud PHI Guard\n(Air-Gapped Edge Mode)"]
-        B3["3. Clinical Escalation Gate\n(Fall / Agitation Alerts)"]
-        B4["4. Watchdog & Soak Guard\n(37.72 MB RSS · 200-Cycle)"]
-    end
-
-    subgraph EDGE["NVIDIA Jetson / DGX Spark Runtime"]
-        TRT["TensorRT / ONNX Runtime\n(Quantized Edge Inference)"]
-        ACT["Actuators & Caregiver UI\n(Low-Latency Voice + Motion)"]
-    end
-
-    CAM --> TRT
-    MIC --> AGENT
-    ENV --> AGENT
-    TRT --> AGENT
-    AGENT <--> MEM
-    AGENT <--> ADAPT
-    AGENT --> B1
-    B1 --> B2 --> B3 --> B4 --> ACT
-```
-
-#### 2. Sovereign Multi-Tenant B2B Systems of Action
-
-Blueprint powering **15+ production-hardened U.S. &amp; EU regulatory compliance platforms** (packaging EPR, EU PPWR/CBAM/DORA/Machinery Reg, U.S. CBP customs defense, CMS/DMEPOS healthcare, port drayage, and municipal licensing) built for strict auditability and zero cross-tenant leakage.
-
-```mermaid
-flowchart LR
-    subgraph INTAKE["Omnichannel Zero-IT Intake"]
-        PDF["Binary PDF / X12 / CSV\n(Pure-Node FlateDecode)"]
-        MAIL["HMAC Inbound Webhooks\n(SSRF-Hardened Fetch)"]
-        API["OpenAPI 3.1 + Next.js 15\n(Fastify 5 · TypeScript)"]
-    end
-
-    subgraph CORE["Deterministic Engine & HIL Control"]
-        MATH["Zero-Float BigInt Math\n(Tariffs, Fees & Ledgers)"]
-        HIL["Configurable HIL Gates\n(Atomic Promote · 409 Guard)"]
-        SOD["DB Four-Eyes SoD\n(Maker / Checker Constraints)"]
-    end
-
-    subgraph DATA["PostgreSQL 16 Sovereign Core"]
-        RLS["FORCE ROW LEVEL SECURITY\n(25-35 Isolated Tables/App)"]
-        WORM["SHA-256 WORM Evidence\n(Immutable Audit Chain)"]
-    end
-
-    subgraph OUT["Governed External Action"]
-        MCP["JSON-RPC 2.0 MCP Server\n(Scoped Agent Tools)"]
-        ZIP["Audit Binder PKZIP\n(Regulator-Ready Exports)"]
-        WH["Signed Domain Webhooks\n(Retry + Dead-Letter Queue)"]
-    end
-
-    PDF --> MATH
-    MAIL --> MATH
-    API --> MATH
-    MATH --> HIL --> SOD
-    SOD --> RLS
-    SOD --> WORM
-    RLS --> MCP
-    WORM --> ZIP
-    RLS --> WH
-```
-
----
-
-### Flagship Engineering Programs &amp; Architectural Case Studies
+### Flagship Engineering Programs &amp; Highlights
 
 <table>
   <tr>
@@ -234,7 +162,7 @@ Active contributor across core AI-agent runtimes, vector databases, multimodal v
     <img src="https://img.shields.io/badge/Browser%20Use-%236883-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Browser Use PR" />
   </a>
   <a href="https://github.com/salesforce/zana/pulls?q=is%3Apr+author%3Afarhan9545">
-    <img src="https://img.shields.io/badge/Salesforce%20Zana-2%20PRs-00A1E0?style=for-the-badge" alt="Salesforce Zana PRs" />
+    <img src="https://img.shields.io/badge/Salesforce%20Zana-2%20PRs-00A1E0?style=for-the-badge&logo=github&logoColor=white" alt="Salesforce Zana PRs" />
   </a>
   <a href="https://github.com/HKUDS/AI-Trader/pull/336">
     <img src="https://img.shields.io/badge/HKUDS%20AI--Trader-MERGED%20%23336-238636?style=for-the-badge&logo=github&logoColor=white" alt="HKUDS AI-Trader Merged PR" />
